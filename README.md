@@ -9,7 +9,7 @@ A single tool, `session_peek`, with three actions:
 
 | action | result |
 | --- | --- |
-| `list` (default) | every live session, newest activity first: status, turn/step, `provider/model`, in-flight tool calls, last input/reply, streaming text, tool-error count. The header carries the build id (`· v0.2.5`) so a running plugin can be matched to its code |
+| `list` (default) | every live session, newest activity first: status, turn/step, `provider/model`, in-flight tool calls, last input/reply, streaming text, tool-error count. The header carries the build id (`· v0.2.6`) so a running plugin can be matched to its code |
 | `detail` | one session by full id, unique prefix, short 8-character id, or `this`: start time, parent/child sessions, cwd, context-window share, open calls, last error with its tool/step/cause, and recent events |
 | `wait` | blocks until a watched session emits activity, then reports what changed — committed events, streamed characters, or a status flip |
 

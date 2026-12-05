@@ -14,7 +14,9 @@
     "cordis.patch.yml",
     "locale/*.json",
     "icon.svg",
-    "README.md"
+    "README.md",
+    "LICENSE",
+    "scripts/*.mjs"
   ],
   "scripts": {
     "test": "node scripts/selftest.mjs",
