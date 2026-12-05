@@ -6,7 +6,7 @@ every running session in this Harness process is doing right now.
 ## Install
 
 ```sh
-dsh plugin --profile web add github:yang5989/dsh-session-peek
+dsh plugin --profile web add dsh-session-peek
 ```
 
 Restart the harness afterwards; the tool is registered on mount. There are no
