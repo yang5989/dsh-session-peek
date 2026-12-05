@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Live session peek",
+    "description": "Lets the agent look into every running session in this Harness process — not just the one it belongs to. Ask it what the other sessions are doing, or have it watch them: the report shows each session's status, turn and step, `provider/model`, the tools currently in flight, its tool-error count, the latest user and assistant text, and the characters the model is streaming at that moment. The `session_peek` tool has three actions: `list` summarizes all live sessions, `detail` inspects one by its short id (start time, parent and child sessions, context-window share, which tool failed at which step, recent events), and `wait` blocks until a watched session moves. Streaming text is held in memory only, is capped per session, and disappears when the session is unloaded; nothing is written to a session log or sent off this machine."
+  }
+}

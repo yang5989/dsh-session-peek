@@ -1,0 +1,55 @@
+{
+  "name": "dsh-session-peek",
+  "version": "0.2.6",
+  "description": "Live cross-session view: lets the agent inspect every running DSH session, including streaming output and in-flight tool calls.",
+  "type": "module",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node scripts/selftest.mjs",
+    "probe": "node scripts/upgrade-probe.mjs"
+  },
+  "engines": {
+    "node": ">=24.9.0",
+    "dsh": ">=0.2.2-rc.5 <0.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "compatibility": {
+      "dshReleases": {
+        "0.2.2-rc.5+": "compatible"
+      }
+    }
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yang5989/dsh-session-peek.git"
+  },
+  "homepage": "https://github.com/yang5989/dsh-session-peek#readme",
+  "bugs": {
+    "url": "https://github.com/yang5989/dsh-session-peek/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "session",
+    "observability",
+    "agent"
+  ],
+  "author": "yang5989"
+}
