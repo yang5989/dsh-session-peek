@@ -3,6 +3,15 @@
 Live cross-session view for DeepSeek Harness: one agent tool that reports what
 every running session in this Harness process is doing right now.
 
+## Install
+
+```sh
+dsh plugin --profile web add github:yang5989/dsh-session-peek
+```
+
+Restart the harness afterwards; the tool is registered on mount. There are no
+dependencies to install and no build step.
+
 ## What it adds
 
 A single tool, `session_peek`, with three actions:
